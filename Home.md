@@ -8,14 +8,13 @@ Fügt Definitionen für allgemeine Gebäude hinzu.
 Für dieses Plugin ist das [Plugin MAHN42 Framework](https://github.com/Mahn42/Minecraft-Bukkit-Mahn42-Framework/wiki) notwendig.
 
 # Gebäude
-## Grundformen
-### Räume
+## Räume
 - Schlafzimmer
 - Küche
 - Werkstatt
-### Häuser
+## Häuser
 - Jagdhaus
 - kleines Haus
 - Haus
-### Schalter und Detektoren
+## Schalter und Detektoren
 - Empfangen von betreten und verlassen von Gebäuden [[Gebäudeschalter]]
