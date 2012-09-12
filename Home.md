@@ -24,3 +24,4 @@ Für dieses Plugin ist das [Plugin MAHN42 Framework](https://github.com/Mahn42/M
 ## Schalter und Detektoren
 
 - Empfangen von betreten und verlassen von Gebäuden [[Gebäudeschalter]]
+- Übertragen von Redstone Signalen über weite Strecken mit [[Sender]] und [[Empfänger]]
