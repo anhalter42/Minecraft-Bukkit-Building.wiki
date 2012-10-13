@@ -1,0 +1,3 @@
+Mit diesem Bau kann ein Spieler von einer Schiene auf einen Wasserweg umsetzen und wieder zurück. Der Spieler fährt mit dem Minecart auf der Schiene und fährt auf den Bau zu. Dann wird der Spieler in sein Boot ins Wasser gesetzt. Dazu muss der Spieler das Boot in der Hand halten.
+
+Fährt der Spieler in einem Boot auf den Bau zu, so wird er in sein Minecart auf die Schiene gesetzt. Dazu muss der Spieler das Minecart in der Hand halten.
