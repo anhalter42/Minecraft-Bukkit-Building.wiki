@@ -21,6 +21,10 @@ Für dieses Plugin ist das [Plugin MAHN42 Framework](https://github.com/Mahn42/M
 - kleines Haus
 - Haus
 
+## Spezielle Bauten
+
+- [Umsetzer](UmsetzerBootMinecart) von Boot zu Minecart und zurück
+
 ## Schalter und Detektoren
 
 - Empfangen von betreten und verlassen von Gebäuden [[Gebäudeschalter]]
