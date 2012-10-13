@@ -23,7 +23,7 @@ Für dieses Plugin ist das [Plugin MAHN42 Framework](https://github.com/Mahn42/M
 
 ## Spezielle Bauten
 
-- [Umsetzer](UmsetzerBootMinecart) von Boot zu Minecart und zurück
+- [[Umsetzer|UmsetzerBootMinecart]] von Boot zu Minecart und zurück
 
 ## Schalter und Detektoren
 
