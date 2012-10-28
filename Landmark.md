@@ -12,3 +12,4 @@ Hier kann auch eines der Schlüsselwörter (nur bei der ersten Landmarke):
 
 Landmarken mit dem selben Namen werden zusammengefasst. Dadurch können Wegstrecken oder Gebiete definiert werden. Per default sind es Gebiete. Wird das Schlüsselwort `line` oder `path` benutzt ist es eine Wegstrecke. 
 
+In der vierten Zeile kann die Farbe definiert werden. Ist der Wert 0 bis 9 ist eine vordefinierte Farbe. Andere Zahlen werden als RRGGBB Farbwert interpretiert.
