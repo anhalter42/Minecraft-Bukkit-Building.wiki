@@ -7,6 +7,8 @@ Das Portal wird aus Ziegelsteinen gebaut. Am linken unterem Pfosten muss ein Sch
 
 ![Portalaufbau](http://img18.imageshack.us/img18/1012/portals.jpg)
 
+Um das Portal zu aktivieren, muss mit einem Buch unterhalb des Schildes auf den Ziegelstein rechtsgeklickt werden. 
+
 ## Verhalten (im Aufbau)
 - In der Zielwelt wird nicht automatisch ein Portal erstellt
 - Es muss ein Rückkehrportal erstellt werden
