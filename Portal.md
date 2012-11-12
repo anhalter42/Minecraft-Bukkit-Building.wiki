@@ -1,3 +1,13 @@
 #Portal
-Ein Portal Gebäude kann zum verlassen der Welt und zum betreten einer anderen Welt genutzt werden.
-Es wird aus Ziegelsteinen gebaut. Am linken unterem Pfosten muss ein Schild angebracht sein. Dort muss in der 4. Zeile der Name der Zielwelt stehen.
+Ein Portal Gebäude kann zum Verlassen der Welt und zum Betreten einer anderen Welt genutzt werden.
+
+## Aufbau
+Das Portal wird aus Ziegelsteinen gebaut. Am linken unterem Pfosten muss ein Schild angebracht sein. Dort muss in der 4. Zeile der Name der Zielwelt stehen.
+
+Um zurück in die Ursprungswelt zu gelangen, muss dafür ebenfalls wieder ein Portal gebaut werden
+
+## Verhalten (im Aufbau)
+- In der Zielwelt wird nicht automatisch ein Portal erstellt
+- Es muss ein Rückkehrportal erstellt werden
+
+### Verhalten bei mehreren Portalen
