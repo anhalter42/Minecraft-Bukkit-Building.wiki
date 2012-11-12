@@ -9,9 +9,8 @@ Das Portal wird aus Ziegelsteinen gebaut. Am linken unterem Pfosten muss ein Sch
 
 Um das Portal zu aktivieren, muss mit einem Buch unterhalb des Schildes auf den Ziegelstein rechtsgeklickt werden. 
 
-## Verhalten (im Aufbau)
-- In der Zielwelt wird nicht automatisch ein Portal erstellt
-- Es muss ein Rückkehrportal erstellt werden
+## Verhalten
+In der Zielwelt wird nicht automatisch ein Portal erstellt. Es muss ein Rückkehrportal erstellt werden.
 
 ### Verhalten bei mehreren Portalen
 Egal, wieviele Portale pro Welt existieren, man kehrt immer in dem Portal zurück, bei dem man angefangen hat. 
