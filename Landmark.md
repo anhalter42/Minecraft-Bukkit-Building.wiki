@@ -1,6 +1,6 @@
 # Landmarke
 
-Landmarken können benutzt werden um Punkte, Wegstrecken oder Gebiete zu markieren. Diese werden dann auf der Karte (Dynamo) angezeigt.
+Landmarken können benutzt werden um Punkte, Wegstrecken oder Gebiete zu markieren. Diese werden dann auf der Karte (Dynmap) angezeigt.
 
 Eine Landmarke wird mit zwei übereinanderstehenden gemeiselten Mauersteinen und am oberen Stein ein Schild gebaut. Die ersten zwei Zeilen im Schild bilden den Namen der Markierung. In der dritten Zeile können Zusatzdaten die das Aussehen der Markierung bestimmen gemacht werden. Hier kann der Name eines Icons stehen:
 <br/>
