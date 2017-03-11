@@ -25,7 +25,8 @@ Für dieses Plugin ist das [Plugin MAHN42 Framework](https://github.com/Mahn42/M
 
 - [[Umsetzer|UmsetzerBootMinecart]] von Boot zu Minecart und zurück
 - [[Landmarke|Landmark]] Markierung für Karte (Dynmap)
-- [[Portal]] portal zum betreten/verlassen von Welten
+- [[Portal]] Portal zum betreten/verlassen von Welten
+- [[Statuen]] Statuen zum Schutz vor Feinden
 
 ## Schalter und Detektoren
 
