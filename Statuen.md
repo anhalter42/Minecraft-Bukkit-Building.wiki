@@ -5,3 +5,23 @@
 Im Umfeld von etwa 200 x 200 Blöcken werden keine Creeper mehr gespawnt.
 
 ![](https://github.com/Mahn42/mahn42.github.com/blob/master/images/Statue%20-%20Creeperschutz.png)
+
+### Zombischutz
+
+Im Umfeld von etwa 200 x 200 Blöcken werden keine Spinne mehr gespawnt.
+Der Zentrale Block muss ein Netherziegelblock sein.
+
+### Bogenschützeschutz
+
+Im Umfeld von etwa 200 x 200 Blöcken werden keine Spinne mehr gespawnt.
+Der Zentrale Block muss ein Knochenblock sein.
+
+### Spinnenschutz
+
+Im Umfeld von etwa 200 x 200 Blöcken werden keine Spinne mehr gespawnt.
+Der Zentrale Block muss ein Magmablock sein.
+
+### Hexenschutz
+
+Im Umfeld von etwa 200 x 200 Blöcken werden keine Spinne mehr gespawnt.
+Der Zentrale Block muss ein Diamantblock sein.
