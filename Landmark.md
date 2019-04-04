@@ -4,7 +4,7 @@ Landmarken können benutzt werden um Punkte, Wegstrecken oder Gebiete zu markier
 
 Eine Landmarke wird mit zwei übereinanderstehenden gemeiselten Mauersteinen und am oberen Stein ein Schild gebaut. Die ersten zwei Zeilen im Schild bilden den Namen der Markierung. In der dritten Zeile können Zusatzdaten die das Aussehen der Markierung bestimmen gemacht werden. Hier kann der Name eines Icons stehen:
 <br/>
-![Icons](http://dev.bukkit.org/media/images/34/116/Markers.png)
+![](https://github.com/Mahn42/mahn42.github.com/blob/master/images/Iconlist.png)
 <br/><br/>
 Hier kann auch eines der Schlüsselwörter (nur bei der ersten Landmarke):
 - `line` oder `path` um eine Wegstrecke zu definieren
